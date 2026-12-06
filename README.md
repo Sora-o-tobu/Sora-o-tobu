@@ -3,13 +3,13 @@
 <!--START_SECTION:waka-->
 
 ```rust
-From: 21 April 2025 - To: 04 December 2026
+From: 21 April 2025 - To: 05 December 2026
 
-Python             285 hrs 16 mins       >>>>>>>>>>>>-------------   47.90 %
-Markdown           84 hrs 26 mins        >>>>---------------------   14.18 %
-C++                68 hrs 28 mins        >>>----------------------   11.50 %
+Python             285 hrs 16 mins       >>>>>>>>>>>>-------------   47.86 %
+Markdown           84 hrs 26 mins        >>>>---------------------   14.17 %
+C++                68 hrs 28 mins        >>>----------------------   11.49 %
 C                  43 hrs 43 mins        >>-----------------------   07.34 %
-TeX                41 hrs 40 mins        >>-----------------------   07.00 %
+TeX                41 hrs 40 mins        >>-----------------------   06.99 %
 ```
 
 <!--END_SECTION:waka-->
